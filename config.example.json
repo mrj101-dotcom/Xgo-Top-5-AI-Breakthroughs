@@ -1,0 +1,29 @@
+{
+  "font_size_body_px": 18,
+  "font_size_heading_px": 26,
+  "gemini": {
+    "api_key": "",
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta",
+    "model": "gemini-3.8-flash",
+    "pro_model": "gemini-3-pro"
+  },
+  "note": "Example settings only. This is a learning guide \u2014 it explains what the video reports and does not confirm the claims. The Riemann Hypothesis claim needs independent verification and peer review.",
+  "pages": [
+    "home",
+    "five",
+    "four",
+    "three",
+    "two",
+    "one",
+    "almost",
+    "quiz",
+    "help"
+  ],
+  "price_usd": 49,
+  "product": "Garland Top 5 AI Breakthroughs of December",
+  "quiz_questions": 5,
+  "theme": "navy-teal-gold",
+  "version": "1.3.2",
+  "video_inspiration": "Top 5 AI Breakthroughs of December",
+  "video_period": "Last two weeks before 1 December 2026"
+}
