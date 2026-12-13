@@ -1,6 +1,6 @@
-# Garland Top 5 AI Breakthroughs of December — Something New to Learn
+# Xgo Top 5 AI Breakthroughs of December — Something New to Learn
 
-**US$49 one-off — v1.3.2**
+**US$19 one-off — v1.3.2**
 
 **What's new in v1.3.2 (Dec 2026):** Google Gemini (hosted) documented in a new `GEMINI.md` and in `config.example.json` — the correct `generateContent` API, `gemini-3.8-flash`, base `https://generativelanguage.googleapis.com/v1beta`, with an empty placeholder key only. Gemini 3 update: default model `gemini-3.8-flash`, pro option `gemini-3-pro`. This guide itself still runs fully offline and connects to nothing; Gemini is for buyers who want to try a frontier model themselves with their own key from Google AI Studio.
 
@@ -53,14 +53,14 @@ you can experiment yourself.
 No Gemini 5 exists as of Dec 2026 — latest is Gemini 3.8 Flash / Gemini 3 Pro. Updated Dec 2026.
 
 Honest limits: this guide does **not** beat Gemini on raw capability,
-model size, or scale. It is a learning guide, not a model. Garland
+model size, or scale. It is a learning guide, not a model. Xgo
 wins on being a clear, simple, one-off guide you can learn from, with
 the checking notes included. Live Gemini answers cost whatever Google
 charges under your account, and they need the internet.
 
-## Why Garland
+## Why Xgo
 
-One file, works offline, no account, no subscription, US$49 one-off. Simple, readable, yours to keep. It does not beat big news or course platforms on scale or speed — it wins on being a clear, honest guide you can learn from, with the checking notes included.
+One file, works offline, no account, no subscription, US$19 one-off. Simple, readable, yours to keep. It does not beat big news or course platforms on scale or speed — it wins on being a clear, honest guide you can learn from, with the checking notes included.
 
 ## Honest limits — read this
 

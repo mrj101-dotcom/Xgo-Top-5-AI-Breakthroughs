@@ -1,4 +1,4 @@
-# API.md — Garland Top 5 AI Breakthroughs of December
+# API.md — Xgo Top 5 AI Breakthroughs of December
 
 **Version:** v1.3.2
 
@@ -14,7 +14,7 @@ page or in chat.
 | Use | API | Base URL | Auth |
 |---|---|---|---|
 | Trying a frontier model yourself | Google Gemini API — `generateContent` | `https://generativelanguage.googleapis.com/v1beta` | Buyer's own key from Google AI Studio, sent in the `x-goog-api-key` header. Example model: `gemini-3.8-flash`. Endpoint: `POST /v1beta/models/gemini-3.8-flash:generateContent`. Pro option: `gemini-3-pro`. No key is included. See `GEMINI.md`. |
-| Trying a local model | Ollama | `http://localhost:11434` | No key — local only. See the Garland Local AI Engines product for `GET /api/tags` and `POST /api/generate` |
+| Trying a local model | Ollama | `http://localhost:11434` | No key — local only. See the Xgo Local AI Engines product for `GET /api/tags` and `POST /api/generate` |
 | Trying another hosted model | OpenAI API (or any OpenAI-compatible API) | `https://api.openai.com/v1` | Buyer's own API key, server-side only |
 
 ## Google Gemini — the hosted option
